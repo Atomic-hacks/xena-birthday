@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* 1. Import the font */
+@font-face {
+  font-family: "Cinzel";
+  src: url("/Cinzel.ttf") format("truetype"); /* adjust path if needed */
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 2. Apply globally */
+body {
+  font-family: "Cinzel", serif;
+  /* optional cinematic styling */
+  color: #fff;
+  background-color: #111; /* or your desired background */
+  line-height: 1.6;
+}
+
+/* 3. Optional header styling for cinematic effect */
+h1,
+h2,
+h3 {
+  font-family: "Cinzel", serif;
+  letter-spacing: 2px; /* gives cinematic spacing */
+  text-transform: uppercase; /* classic cinematic look */
+}
+
+/* 4. Optional text shadow for drama */
+h1 {
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+}
